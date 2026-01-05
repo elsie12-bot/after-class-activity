@@ -1,0 +1,41 @@
+<html>
+    <head>
+        <header>
+            <h2>Navigational Links</h2>
+            <nav>
+                <ul>
+                   <li><a href="#menu"></a></li>
+                   <li><a href="#home"></a></li>
+                   <li><a href="#posts"></a></li>
+                </ul>
+            </nav>
+        </header>        
+
+        <main>
+        <section>
+            <article>
+                <h2>Facts About The Human Body</h2>
+                <p>
+                    The human body is full of incredible facts: it produces a liter of saliva daily, has blood vessels long enough to circle the Earth multiple times, and bones stronger than steel.    
+                </p>
+            </article>
+        <aside>
+            <p>A study was conducted on the human body and your brain is more active when sleeping, you shed millions of skin cells yearly, and your heart beats over 100,000 times a day, while your lungs have a surface area like a tennis court.
+            </p>
+        </aside>
+        </section>
+        <figure>
+            <img crs="human body image.jpeg"/>
+            <figcaption>A cute dog.</figcaption>
+        </figure>
+        <audio controls>
+            <source src="factsaboutthehumanbody.mp3" type="audio/mp3">
+        </audio>
+        <video src="the-human-body-video.mp4" controls>
+        </video>
+        <embed src="the-human-body-system.gif"/>
+    
+    </main>
+
+    <footer>
+        <p>search on youtube, science facts for more info</p>
